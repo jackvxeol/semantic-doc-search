@@ -79,3 +79,12 @@ The index is rebuilt from scratch each time.
   is fine for dozens of documents and not for millions.
 - **No auth**: the web UI is a local demo; do not expose it to the internet
   with private documents in `docs/`.
+
+
+## Tech stack
+
+Python · sentence-transformers (`all-MiniLM-L6-v2`) · NumPy · FastAPI · vanilla HTML/CSS/JS web UI
+
+## License
+
+MIT — see [LICENSE](LICENSE).
